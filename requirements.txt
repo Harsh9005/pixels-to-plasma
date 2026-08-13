@@ -1,0 +1,35 @@
+# pixels-to-plasma -- pinned environment
+#
+# Interpreter: /usr/local/bin/python3
+#   CPython 3.13.0 on Darwin 25.5.0 arm64 (Apple M2 Pro, 10 cores)
+#
+# Every number in the README and in outputs/results.json came off that interpreter
+# with the three versions below. They are what it reported at run time, not a
+# compatible range I assume would work.
+#
+#     /usr/local/bin/python3 -m pip install -r requirements.txt
+#
+# torch and numpy carry the whole experiment; matplotlib is needed only to rebuild
+# the five figures (figures/build-explorer.py, which rebuilds the interactive page,
+# needs numpy alone). Nothing else is imported anywhere in src/, figures/ or
+# run-experiment.py -- in particular there is no scipy.
+#
+# scikit-learn is deliberately absent. It IS installed on this interpreter and it
+# does not import: the compiled extension is an x86_64 object on an arm64 machine.
+#
+#     ImportError: dlopen(.../sklearn/__check_build/_check_build.cpython-313-darwin.so,
+#     0x0002): tried: ... (mach-o file, but is an incompatible architecture
+#     (have 'x86_64', need 'arm64e' or 'arm64e.v1' or 'arm64' or 'arm64'))
+#
+# So every linear probe and every PCA here goes through numpy lstsq and SVD
+# instead (src/probes.py). If you add a dependency, check that it does not pull
+# sklearn in behind you -- on this machine that turns an import into a crash.
+#
+# Device is not pinned in this file because it is measured rather than chosen:
+# train.device_benchmark() times one optimiser step on every available device at
+# the start of each run and pins the faster one. On this machine that is the CPU;
+# see the README for the numbers and the reason.
+
+torch==2.6.0
+numpy==2.4.2
+matplotlib==3.10.1

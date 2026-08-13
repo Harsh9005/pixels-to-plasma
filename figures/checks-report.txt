@@ -1,0 +1,39 @@
+F22  greyscale separation -- relative luminance, floor delta L >= 0.10
+       black       #000000  L = 0.000
+       blue        #0072B2  L = 0.152
+       vermillion  #D55E00  L = 0.222
+       green       #009E73  L = 0.257
+       purple      #CC79A7  L = 0.293
+       sky         #56B4E9  L = 0.405
+       orange      #E69F00  L = 0.416
+       yellow      #F0E442  L = 0.744
+       fig1: 4 series ['black', 'blue', 'green', 'orange'] min delta L = 0.104  PASS
+       fig2 panel a: 2 series ['black', 'vermillion'] min delta L = 0.222  PASS
+       fig2 panel b: 3 series ['black', 'orange', 'vermillion'] min delta L = 0.195  PASS
+       fig2 panel c: 2 series ['black', 'vermillion'] min delta L = 0.222  PASS
+       fig3: 2 series ['blue', 'black'] min delta L = 0.152  PASS
+       fig4 panel a: 2 series ['black', 'blue'] min delta L = 0.152  PASS
+       fig4 panel b: 2 series ['black', 'vermillion'] min delta L = 0.222  PASS
+       fig5: 2 series ['black', 'blue'] min delta L = 0.152  PASS
+
+F23  WCAG contrast on white -- text floor 4.5:1
+       ACCENT_TEXT  #C25600   4.54:1  text              PASS
+       ACCENT       #D55E00   3.87:1  stroke/fill only  n/a, not used for text
+       black        #000000  21.00:1  text              PASS
+       blue         #0072B2   5.19:1  text              PASS
+       orange       #E69F00   2.25:1  stroke/fill only  n/a, not used for text
+       MUTED        #666666   5.74:1  text              PASS
+
+F24  size variation within a role, across the suite -- floor 0.50
+       fig1-percolation: placed scale 0.9995, 24 text artists
+       fig2-validation: placed scale 0.9995, 36 text artists
+       fig3-probes: placed scale 0.9995, 20 text artists
+       fig4-saliency: placed scale 0.9995, 29 text artists
+       fig5-limits: placed scale 0.9995, 24 text artists
+       annotation     n =  26   8.00- 8.00 pt  variation 0.00  PASS
+       axis label     n =  22  16.93-16.93 pt  variation 0.00  PASS
+       legend         n =   4   8.00- 8.00 pt  variation 0.00  PASS
+       panel letter   n =  12  17.99-17.99 pt  variation 0.00  PASS
+       tick label     n =  69  14.82-14.82 pt  variation 0.00  PASS
+
+overall: ALL PASS

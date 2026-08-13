@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Model checkpoints. outputs/model-seed0.pt is the single exception and is
+# committed on purpose: it is 500 kB, and src/saliency.py reloads it to redo the
+# entire saliency stage in seconds instead of refitting for 26 minutes.
+*.pt
+*.pth
+*.ckpt
+!outputs/model-seed0.pt
+
+# Large regenerated outputs. results.json (40 kB), explorer-data.json (277 kB),
+# the figures and the interactive page are committed so a reader can see every
+# number without running anything. arrays.npz is 9.4 MB of per-image arrays --
+# run-experiment.py rebuilds it, and the figure scripts need it.
+outputs/arrays.npz
+
+# local session-log artifacts
+.session_log.*.md

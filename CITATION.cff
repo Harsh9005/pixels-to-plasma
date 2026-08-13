@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "pixels-to-plasma: a differentiable chain from micrograph to plasma concentration-time curve"
+abstract: >-
+  A procedural porous-matrix micrograph is encoded by a small CNN into a
+  low-dimensional latent that parameterises a release ODE; the release rate is
+  convolved with a unit-impulse disposition function to give a plasma
+  concentration-time curve. The training loss sits only on the systemic
+  endpoint, so gradients travel from a clinical-grade number back to individual
+  pixels. Validation is reported as percent prediction error against IVIVC
+  acceptance thresholds rather than as R-squared.
+type: software
+authors:
+  - family-names: Modh
+    given-names: Harshvardhan
+    email: hbmodh@gmail.com
+    orcid: "https://orcid.org/0000-0001-7651-337X"
+repository-code: "https://github.com/Harsh9005/pixels-to-plasma"
+license: MIT
+keywords:
+  - differentiable simulation
+  - in vitro in vivo correlation
+  - pharmacokinetics
+  - physics-informed machine learning
+  - mechanistic modelling

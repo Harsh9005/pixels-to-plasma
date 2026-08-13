@@ -1,0 +1,115 @@
+figure QC gate -- 2026-08-12 22:20:00
+interpreter: /usr/local/bin/python3
+placed width: 180 mm
+
+=== fig1-percolation ===
+  saved figures/fig1-percolation.{pdf,png}   F17 pre-check: 6 finding(s)
+    - 'floor $\\varphi$ = 0.55' 8.0 pt < 8.0 pt floor (other)
+    - 'CV 6–21%\nat fixed settings' 8.0 pt < 8.0 pt floor (other)
+    - '$L$ = 2 px' 8.0 pt < 8.0 pt floor (other)
+    - '$L$ = 4 px' 8.0 pt < 8.0 pt floor (other)
+    - '$L$ = 6 px' 8.0 pt < 8.0 pt floor (other)
+    - '$L$ = 7 px' 8.0 pt < 8.0 pt floor (other)
+fig1  F22 greyscale separation (4 series): PASS
+fig1  F23 accent TEXT contrast: 4.54:1 PASS
+fig1  spanning fraction measured over 20 seeds per cell
+fig1-percolation  [PASS]  placed 180 mm (declared, s=0.9995), figsize=[np.float64(7.09), np.float64(3.05)], layout=ConstrainedLayoutEngine
+   F16   PASS  0 finding(s)
+   F27   PASS  0 finding(s)
+   F17   PASS  0 finding(s)
+   F26a  PASS  0 integrity finding(s)
+   F26b  score 2/2  0 craft defect(s)
+   F28   score 2/2  0 defect(s), 0 craft  ·  2 panels, reading order ab, grid 2x1, w_min 62.72 mm, ceiling 2 cols
+      - {"rule": "defective_spelling", "symbol": "epsilon", "found": "porosity", "want": "$\\varepsilon$", "severity": "advisory", "fix": "emit '$\\\\varepsilon$' for strain", "check": "F26b", "label": "target porosity $\\varphi$", "role": "axis-label", "ax": 0}
+      - {"rule": "defective_spelling", "symbol": "epsilon", "found": "porosity", "want": "$\\varepsilon$", "severity": "advisory", "fix": "emit '$\\\\varepsilon$' for strain", "check": "F26b", "label": "target porosity $\\varphi$", "role": "axis-label", "ax": 1}
+
+1 report(s): 1 blocking-clean, 0 failing
+
+=== fig2-validation ===
+  saved figures/fig2-validation.{pdf,png}   F17 pre-check: 9 finding(s)
+    - '$\\pm$15%' 8.0 pt < 8.0 pt floor (other)
+    - '$\\pm$10%' 8.0 pt < 8.0 pt floor (other)
+    - 'external\n1.08$\\pm$0.62%' 8.0 pt < 8.0 pt floor (other)
+    - '$C_\\mathrm{max}$' 8.0 pt < 8.0 pt floor (other)
+    - 'AUC' 8.0 pt < 8.0 pt floor (other)
+    - 'gate $\\pm$10%' 8.0 pt < 8.0 pt floor (other)
+    - 'obs.' 8.0 pt < 8.0 pt floor (other)
+    - 'pred.' 8.0 pt < 8.0 pt floor (other)
+    - 'AUC 0.31$\\pm$0.18%' 8.0 pt < 8.0 pt floor (other)
+fig2  F22 greyscale separation panel a (2 series): PASS
+fig2  F22 greyscale separation panel b (3 series): PASS
+fig2  F22 greyscale separation panel c (2 series): PASS
+fig2  F23 accent TEXT contrast: 4.54:1 PASS
+fig2  panel a: 11 LOFO folds + external, all out of sample; concentrations in 10^-3 per L
+fig2-validation  [PASS]  placed 180 mm (declared, s=0.9995), figsize=[np.float64(7.09), np.float64(2.95)], layout=ConstrainedLayoutEngine
+   F16   PASS  0 finding(s)
+   F27   PASS  0 finding(s)
+   F17   PASS  0 finding(s)
+   F26a  PASS  0 integrity finding(s)
+   F26b  score 2/2  0 craft defect(s)
+   F28   score 2/2  0 defect(s), 0 craft  ·  3 panels, reading order abc, grid 3x1, w_min 48.67 mm, ceiling 3 cols
+
+1 report(s): 1 blocking-clean, 0 failing
+
+=== fig3-probes ===
+  saved figures/fig3-probes.{pdf,png}   F17 pre-check: 2 finding(s)
+    - '$R^2_\\mathrm{CV}$ = 0.847\ncontrol -0.021' 8.0 pt < 8.0 pt floor (other)
+    - 'shuffled-target control' 8.0 pt < 8.0 pt floor (other)
+fig3  F22 greyscale separation (2 series): PASS
+fig3  F23 accent TEXT contrast: 4.54:1 PASS
+fig3  panel b is a single fill series with a direct label, so the 4-line greyscale ladder does not apply
+fig3-probes  [PASS]  placed 180 mm (declared, s=0.9995), figsize=[np.float64(7.09), np.float64(3.05)], layout=ConstrainedLayoutEngine
+   F16   PASS  0 finding(s)
+   F27   PASS  0 finding(s)
+   F17   PASS  0 finding(s)
+   F26a  PASS  0 integrity finding(s)
+   F26b  score 2/2  0 craft defect(s)
+   F28   score 2/2  0 defect(s), 0 craft  ·  2 panels, reading order ab, grid 2x1, w_min 84.91 mm, ceiling 2 cols
+
+1 report(s): 1 blocking-clean, 0 failing
+
+=== fig4-saliency ===
+  saved figures/fig4-saliency.{pdf,png}   F17 pre-check: 7 finding(s)
+    - 'burst band' 8.0 pt < 8.0 pt floor (other)
+    - 'top decile of $|dC_\\mathrm{max}/dx|$\n$\\v' 8.0 pt < 8.0 pt floor (other)
+    - 'trained' 8.0 pt < 8.0 pt floor (other)
+    - 'untrained' 8.0 pt < 8.0 pt floor (other)
+    - 'band 1.45$\\times$ null\ncontrol 1.08$\\tim' 8.0 pt < 8.0 pt floor (other)
+    - 'true +0.89' 8.0 pt < 8.0 pt floor (other)
+    - 'model -0.67' 8.0 pt < 8.0 pt floor (other)
+fig4  F22 greyscale separation panel a (2 series): PASS
+fig4  F22 greyscale separation panel b (2 series): PASS
+fig4  F23 accent TEXT contrast: 4.54:1 PASS
+fig4  panel a is an image panel, not a line series: exemplar image 672, band share 0.254 against a suite mean of 0.181 and a uniform null of 0.125; signs agree: False
+fig4-saliency  [PASS]  placed 180 mm (declared, s=0.9995), figsize=[np.float64(7.09), np.float64(2.95)], layout=ConstrainedLayoutEngine
+   F16   PASS  0 finding(s)
+   F27   PASS  0 finding(s)
+   F17   PASS  0 finding(s)
+   F26a  PASS  0 integrity finding(s)
+   F26b  score 2/2  0 craft defect(s)
+   F28   score 2/2  0 defect(s), 0 craft  ·  3 panels, reading order abc, grid 3x1, w_min 56.54 mm, ceiling 3 cols
+
+1 report(s): 1 blocking-clean, 0 failing
+
+=== fig5-limits ===
+  saved figures/fig5-limits.{pdf,png}   F17 pre-check: 6 finding(s)
+    - 'per formulation' 8.0 pt < 8.0 pt floor (other)
+    - 'per image' 8.0 pt < 8.0 pt floor (other)
+    - 'external gate 15%' 8.0 pt < 8.0 pt floor (other)
+    - '$\\varphi$ 0.559, $\\tau$ 1.91' 8.0 pt < 8.0 pt floor (other)
+    - '$\\varphi$ 0.711, $\\tau$ 2.55' 8.0 pt < 8.0 pt floor (other)
+    - 'curves 0.80% apart\n3,910 of 237,600 pair' 8.0 pt < 8.0 pt floor (other)
+fig5  F22 greyscale separation (2 series): PASS
+fig5  F23 accent TEXT contrast: 4.54:1 PASS
+fig5  F24 spread across this figure's role ladder: 0.18 (floor 0.50); the suite-level F24, within a role, is in check-f22-f23-f24.py
+fig5-limits  [PASS]  placed 180 mm (declared, s=0.9995), figsize=[np.float64(7.09), np.float64(3.05)], layout=ConstrainedLayoutEngine
+   F16   PASS  0 finding(s)
+   F27   PASS  0 finding(s)
+   F17   PASS  0 finding(s)
+   F26a  PASS  0 integrity finding(s)
+   F26b  score 2/2  0 craft defect(s)
+   F28   score 2/2  0 defect(s), 0 craft  ·  2 panels, reading order ab, grid 2x1, w_min 57.77 mm, ceiling 3 cols
+
+1 report(s): 1 blocking-clean, 0 failing
+
+overall: ALL BLOCKING CHECKS PASS
